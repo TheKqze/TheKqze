@@ -1,4 +1,4 @@
-# Hi 👋, I'm José Barrientos
+# Hi 👋, I'm Kqze
 
 A passionate developer. Always learning and building new things.
 
