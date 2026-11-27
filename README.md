@@ -8,7 +8,7 @@ A passionate developer. Always learning and building new things.
   <a href="https://github.com/TheKqze">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://instagram.com/TheKqze">
+  <a href="https://instagram.com/kqze.exe">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
   <a href="https://twitter.com/ElKqze">
