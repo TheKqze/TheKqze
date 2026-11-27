@@ -11,9 +11,6 @@ A passionate developer. Always learning and building new things.
   <a href="https://instagram.com/kqze.exe">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="https://twitter.com/ElKqze">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
-  </a>
 </div>
 
 ### 🛠️ Languages and Tools:
